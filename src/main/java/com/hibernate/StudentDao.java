@@ -1,1 +1,5 @@
-add student dao
+package com.hibernate;
+
+public class StudentDao {
+
+}
